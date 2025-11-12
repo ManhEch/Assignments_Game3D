@@ -1,0 +1,214 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\Assignment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|c:\\users\\admin\\assignment\\assets\\script\\cs2_movement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\cs2_movement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\Assignment\\assets\\script\\winzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\winzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\Assignment\\assets\\script\\coin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\coin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\Assignment\\assets\\script\\levelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\levelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\Assignment\\assets\\script\\botai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\botai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\Assignment\\assets\\script\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\Assignment\\assets\\script\\mouselook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\mouselook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\Assignment\\assets\\script\\deathzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\deathzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\Assignment\\assets\\script\\tilebehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\tilebehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\Assignment\\assets\\script\\mazegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\mazegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|C:\\Users\\ADMIN\\Assignment\\assets\\script\\exittrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55A6F013-71BA-212A-A5A1-A8C0179D0F5F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\exittrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\Assignment\\assets\\script\\coinpickup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assets\\script\\coinpickup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BotAI.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\BotAI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\BotAI.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\BotAI.cs",
+              "RelativeToolTip": "Assets\\Script\\BotAI.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAswJUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:21:45.588Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Coin.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\Coin.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Coin.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\Coin.cs",
+              "RelativeToolTip": "Assets\\Script\\Coin.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:05:11.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CS2_Movement.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\CS2_Movement.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\CS2_Movement.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\CS2_Movement.cs",
+              "RelativeToolTip": "Assets\\Script\\CS2_Movement.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAA9wHcAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T09:51:25.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PlayerMovement.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Script\\PlayerMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:10:38.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MouseLook.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\MouseLook.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\MouseLook.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\MouseLook.cs",
+              "RelativeToolTip": "Assets\\Script\\MouseLook.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T03:53:12.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WinZone.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\WinZone.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\WinZone.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\WinZone.cs",
+              "RelativeToolTip": "Assets\\Script\\WinZone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T03:37:22.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LevelManager.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\LevelManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\LevelManager.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\LevelManager.cs",
+              "RelativeToolTip": "Assets\\Script\\LevelManager.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAcwKkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T03:33:36.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TileBehaviour.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\TileBehaviour.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\TileBehaviour.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\TileBehaviour.cs",
+              "RelativeToolTip": "Assets\\Script\\TileBehaviour.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T03:31:32.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ExitTrigger.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\ExitTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ExitTrigger.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\ExitTrigger.cs",
+              "RelativeToolTip": "Assets\\Script\\ExitTrigger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T01:18:02.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DeathZone.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\DeathZone.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\DeathZone.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\DeathZone.cs",
+              "RelativeToolTip": "Assets\\Script\\DeathZone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T03:36:35.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CoinPickup.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\CoinPickup.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\CoinPickup.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\CoinPickup.cs",
+              "RelativeToolTip": "Assets\\Script\\CoinPickup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T01:09:34.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MazeGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\MazeGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\MazeGenerator.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Assignment\\Assets\\Script\\MazeGenerator.cs",
+              "RelativeToolTip": "Assets\\Script\\MazeGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T00:45:39.723Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
